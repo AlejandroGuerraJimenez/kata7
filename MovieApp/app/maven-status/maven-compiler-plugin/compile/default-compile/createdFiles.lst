@@ -1,0 +1,15 @@
+software\ulpgc\kata7\application\webservice\HistogramSerializer.class
+software\ulpgc\kata7\application\DB\DatabaseStore.class
+software\ulpgc\kata7\application\MovieDeserializer.class
+software\ulpgc\kata7\application\webservice\MovieWebService.class
+software\ulpgc\kata7\application\Stream\Main.class
+software\ulpgc\kata7\application\DB\DatabaseRecorder.class
+software\ulpgc\kata7\application\Desktop.class
+software\ulpgc\kata7\architecture\viewmodel\Histogram.class
+software\ulpgc\kata7\architecture\Model\Movie.class
+software\ulpgc\kata7\application\DB\Main.class
+software\ulpgc\kata7\architecture\io\Recorder.class
+software\ulpgc\kata7\application\webservice\Main.class
+software\ulpgc\kata7\application\Stream\RemoteStore.class
+software\ulpgc\kata7\architecture\viewmodel\HistogramBuilder.class
+software\ulpgc\kata7\architecture\io\Store.class
